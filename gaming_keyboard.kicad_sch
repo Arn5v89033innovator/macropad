@@ -1,0 +1,1035 @@
+(kicad_sch
+  (version 20230121)
+  (generator "eeschema")
+
+  (paper "A2")
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 20.00 20.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000001")
+    (property "Reference" "SW1"
+      (at 20.00 16.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "ESC"
+      (at 20.00 24.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 20.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 20.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 36.00 20.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000002")
+    (property "Reference" "D1"
+      (at 36.00 17.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 36.00 23.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 36.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 36.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 22.54 20.00) (xy 33.46 20.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000003")
+  )
+
+  (label "ROW0"
+    (at 17.46 20.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000004")
+  )
+
+  (label "COL0"
+    (at 38.54 20.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000005")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 75.00 20.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000006")
+    (property "Reference" "SW2"
+      (at 75.00 16.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1"
+      (at 75.00 24.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 75.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 75.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 91.00 20.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000007")
+    (property "Reference" "D2"
+      (at 91.00 17.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 91.00 23.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 91.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 91.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 77.54 20.00) (xy 88.46 20.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000008")
+  )
+
+  (label "ROW0"
+    (at 72.46 20.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000009")
+  )
+
+  (label "COL1"
+    (at 93.54 20.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000010")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 130.00 20.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000011")
+    (property "Reference" "SW3"
+      (at 130.00 16.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "2"
+      (at 130.00 24.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 130.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 130.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 146.00 20.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000012")
+    (property "Reference" "D3"
+      (at 146.00 17.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 146.00 23.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 146.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 146.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 132.54 20.00) (xy 143.46 20.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000013")
+  )
+
+  (label "ROW0"
+    (at 127.46 20.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000014")
+  )
+
+  (label "COL2"
+    (at 148.54 20.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000015")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 185.00 20.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000016")
+    (property "Reference" "SW4"
+      (at 185.00 16.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "3"
+      (at 185.00 24.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 185.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 185.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 201.00 20.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000017")
+    (property "Reference" "D4"
+      (at 201.00 17.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 201.00 23.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 201.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 201.00 20.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 187.54 20.00) (xy 198.46 20.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000018")
+  )
+
+  (label "ROW0"
+    (at 182.46 20.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000019")
+  )
+
+  (label "COL3"
+    (at 203.54 20.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000020")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 20.00 60.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000021")
+    (property "Reference" "SW5"
+      (at 20.00 56.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "Tab"
+      (at 20.00 64.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 20.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 20.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 36.00 60.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000022")
+    (property "Reference" "D5"
+      (at 36.00 57.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 36.00 63.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 36.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 36.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 22.54 60.00) (xy 33.46 60.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000023")
+  )
+
+  (label "ROW1"
+    (at 17.46 60.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000024")
+  )
+
+  (label "COL0"
+    (at 38.54 60.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000025")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 75.00 60.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000026")
+    (property "Reference" "SW6"
+      (at 75.00 56.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "Q"
+      (at 75.00 64.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 75.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 75.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 91.00 60.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000027")
+    (property "Reference" "D6"
+      (at 91.00 57.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 91.00 63.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 91.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 91.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 77.54 60.00) (xy 88.46 60.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000028")
+  )
+
+  (label "ROW1"
+    (at 72.46 60.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000029")
+  )
+
+  (label "COL1"
+    (at 93.54 60.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000030")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 130.00 60.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000031")
+    (property "Reference" "SW7"
+      (at 130.00 56.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "W"
+      (at 130.00 64.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 130.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 130.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 146.00 60.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000032")
+    (property "Reference" "D7"
+      (at 146.00 57.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 146.00 63.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 146.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 146.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 132.54 60.00) (xy 143.46 60.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000033")
+  )
+
+  (label "ROW1"
+    (at 127.46 60.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000034")
+  )
+
+  (label "COL2"
+    (at 148.54 60.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000035")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 185.00 60.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000036")
+    (property "Reference" "SW8"
+      (at 185.00 56.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "E"
+      (at 185.00 64.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 185.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 185.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 201.00 60.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000037")
+    (property "Reference" "D8"
+      (at 201.00 57.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 201.00 63.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 201.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 201.00 60.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 187.54 60.00) (xy 198.46 60.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000038")
+  )
+
+  (label "ROW1"
+    (at 182.46 60.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000039")
+  )
+
+  (label "COL3"
+    (at 203.54 60.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000040")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 20.00 100.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000041")
+    (property "Reference" "SW9"
+      (at 20.00 96.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "Caps"
+      (at 20.00 104.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 20.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 20.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 36.00 100.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000042")
+    (property "Reference" "D9"
+      (at 36.00 97.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 36.00 103.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 36.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 36.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 22.54 100.00) (xy 33.46 100.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000043")
+  )
+
+  (label "ROW2"
+    (at 17.46 100.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000044")
+  )
+
+  (label "COL0"
+    (at 38.54 100.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000045")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 75.00 100.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000046")
+    (property "Reference" "SW10"
+      (at 75.00 96.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "A"
+      (at 75.00 104.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 75.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 75.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 91.00 100.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000047")
+    (property "Reference" "D10"
+      (at 91.00 97.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 91.00 103.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 91.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 91.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 77.54 100.00) (xy 88.46 100.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000048")
+  )
+
+  (label "ROW2"
+    (at 72.46 100.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000049")
+  )
+
+  (label "COL1"
+    (at 93.54 100.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000050")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 130.00 100.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000051")
+    (property "Reference" "SW11"
+      (at 130.00 96.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "S"
+      (at 130.00 104.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 130.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 130.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 146.00 100.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000052")
+    (property "Reference" "D11"
+      (at 146.00 97.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 146.00 103.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 146.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 146.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 132.54 100.00) (xy 143.46 100.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000053")
+  )
+
+  (label "ROW2"
+    (at 127.46 100.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000054")
+  )
+
+  (label "COL2"
+    (at 148.54 100.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000055")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 185.00 100.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000056")
+    (property "Reference" "SW12"
+      (at 185.00 96.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "D"
+      (at 185.00 104.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 185.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 185.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 201.00 100.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000057")
+    (property "Reference" "D12"
+      (at 201.00 97.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 201.00 103.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 201.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 201.00 100.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 187.54 100.00) (xy 198.46 100.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000058")
+  )
+
+  (label "ROW2"
+    (at 182.46 100.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000059")
+  )
+
+  (label "COL3"
+    (at 203.54 100.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000060")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 20.00 140.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000061")
+    (property "Reference" "SW13"
+      (at 20.00 136.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "Shift"
+      (at 20.00 144.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 20.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 20.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 36.00 140.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000062")
+    (property "Reference" "D13"
+      (at 36.00 137.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 36.00 143.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 36.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 36.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 22.54 140.00) (xy 33.46 140.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000063")
+  )
+
+  (label "ROW3"
+    (at 17.46 140.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000064")
+  )
+
+  (label "COL0"
+    (at 38.54 140.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000065")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 75.00 140.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000066")
+    (property "Reference" "SW14"
+      (at 75.00 136.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "Z"
+      (at 75.00 144.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 75.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 75.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 91.00 140.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000067")
+    (property "Reference" "D14"
+      (at 91.00 137.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 91.00 143.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 91.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 91.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 77.54 140.00) (xy 88.46 140.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000068")
+  )
+
+  (label "ROW3"
+    (at 72.46 140.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000069")
+  )
+
+  (label "COL1"
+    (at 93.54 140.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000070")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 130.00 140.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000071")
+    (property "Reference" "SW15"
+      (at 130.00 136.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "X"
+      (at 130.00 144.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 130.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 130.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 146.00 140.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000072")
+    (property "Reference" "D15"
+      (at 146.00 137.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 146.00 143.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 146.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 146.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 132.54 140.00) (xy 143.46 140.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000073")
+  )
+
+  (label "ROW3"
+    (at 127.46 140.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000074")
+  )
+
+  (label "COL2"
+    (at 148.54 140.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000075")
+  )
+
+  (symbol
+    (lib_id "Device:SW_Push")
+    (at 185.00 140.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000076")
+    (property "Reference" "SW16"
+      (at 185.00 136.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "Ctrl"
+      (at 185.00 144.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_PCB"
+      (at 185.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 185.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (symbol
+    (lib_id "Device:D")
+    (at 201.00 140.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000077")
+    (property "Reference" "D16"
+      (at 201.00 137.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "1N4148"
+      (at 201.00 143.00 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 201.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "~"
+      (at 201.00 140.00 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+  )
+
+  (wire
+    (pts (xy 187.54 140.00) (xy 198.46 140.00))
+    (stroke (width 0) (type default))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000078")
+  )
+
+  (label "ROW3"
+    (at 182.46 140.00 180)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000079")
+  )
+
+  (label "COL3"
+    (at 203.54 140.00 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "bbbbbbbb-cccc-dddd-eeee-000000000080")
+  )
+
+  (sheet_instances
+    (path "/"
+      (page "1")))
+
+)
